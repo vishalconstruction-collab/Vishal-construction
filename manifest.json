@@ -1,0 +1,1 @@
+{"name": "Vishal Construction", "short_name": "Vishal", "start_url": "./", "display": "standalone", "background_color": "#164aa8", "theme_color": "#164aa8", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}
